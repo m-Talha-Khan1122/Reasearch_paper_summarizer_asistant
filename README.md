@@ -21,6 +21,15 @@ The application helps students, researchers, and academic learners understand re
 - **Interactive Web Interface:** Built with Streamlit.
 - **Secure API Configuration:** Uses environment variables to protect API credentials.
 
+
+
+## 📸 Application Screenshots
+
+### Main Application Interface
+
+![Research Paper AI Assistant](screenshots/app.webp)
+
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
